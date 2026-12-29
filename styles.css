@@ -1,0 +1,145 @@
+:root{--ink:#242321;--muted:#625e58;--paper:#fdfbf7;--line:#ded8ce;--accent:#a84d26;--soft:#f4efe7}
+body{background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:1.02rem}
+.navbar{background:var(--paper)!important;border-bottom:1px solid var(--line);padding:1rem 0}
+.navbar-brand{font-family:Georgia,serif;font-weight:700;color:var(--ink)!important;font-size:1.55rem;letter-spacing:-.04em}
+.navbar .nav-link{color:var(--ink)!important;font-size:.94rem}
+.navbar .nav-link.active{color:var(--accent)!important;font-weight:600}
+#quarto-content{max-width:1230px;margin-inline:auto}
+#quarto-document-content{padding-top:2.2rem;padding-inline:2rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em;font-weight:600;color:var(--ink)}
+h1.title{font-size:clamp(2.7rem,5vw,4rem)}
+h2{border:0;font-size:2rem}
+a{color:var(--accent)}
+.home-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center;border-bottom:1px solid var(--line);padding:1.5rem 0 2.75rem}
+.hero-copy{max-width:37rem}
+.eyebrow{font-size:.73rem;letter-spacing:.12em;color:var(--accent);font-weight:750;margin-bottom:1rem}
+.hero-copy h1{font-size:clamp(4rem,8vw,7.6rem);line-height:.94;margin:0 0 1.25rem;letter-spacing:-.075em}
+.hero-deck{font:1.6rem/1.35 Georgia,serif;color:var(--ink)}
+.hero-copy p:not(.eyebrow):not(.hero-deck){color:var(--muted);line-height:1.65;max-width:28rem}
+.primary-link{display:inline-block;background:var(--ink);border:1px solid var(--ink);color:#fff!important;text-decoration:none;padding:.7rem 1.05rem;border-radius:3px;font-weight:600;font-size:.92rem;margin:.5rem 0}
+.primary-link:hover{background:var(--accent);border-color:var(--accent)}
+.hero-cartoon{margin:0;max-width:460px;justify-self:center;width:100%}
+.hero-cartoon img,.cartoon-grid img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line)}
+.hero-cartoon figcaption,.cartoon-grid figcaption{font-size:.82rem;color:var(--muted);margin-top:.65rem}
+.section-heading{margin:2.3rem 0 1.1rem}
+.project-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.project-index>a{display:flex;flex-direction:column;align-items:flex-start;background:var(--paper);padding:1.35rem;text-decoration:none;color:var(--ink);min-height:204px}
+.project-index>a:hover{background:var(--soft)}
+.project-type{text-transform:uppercase;letter-spacing:.09em;font-size:.69rem;color:var(--accent);font-weight:700}
+.project-index h3{font-size:1.65rem;margin:.6rem 0}
+.project-index p{font-size:.92rem;color:var(--muted);line-height:1.5;margin-bottom:1rem}
+.project-link{font-size:.82rem;color:var(--accent);font-weight:650;margin-top:auto}
+.update-stamp{font-size:.78rem;color:var(--muted);margin:2.2rem 0 0;text-align:right}
+.cartoon-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:2rem 0}
+.cartoon-grid figure{margin:0;align-self:start}
+.cartoon-grid img{aspect-ratio:1/1.15;object-fit:contain;padding:.35rem}
+.cartoon-grid figcaption strong{display:block;font:600 1.3rem Georgia,serif;color:var(--ink);margin-bottom:.35rem}
+.cartoon-grid figcaption span{display:block}
+.track-list{max-width:920px}
+.track{display:grid;grid-template-columns:2.1rem minmax(0,1fr) minmax(235px,310px);gap:.65rem 1rem;align-items:center;border-top:1px solid var(--line);padding:1.15rem 0}
+.track-no{font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.track h3{margin:0 0 .2rem;font-size:1.2rem;letter-spacing:-.02em}
+.track p{margin:0;color:var(--muted);font-size:.88rem}
+.track audio{width:100%;height:38px}
+.track-links{grid-column:2/4;font-size:.84rem}
+.album-intro{max-width:750px;margin-bottom:2rem}
+.album-intro h2{font-size:2.25rem;margin-bottom:.2rem}
+.book-list{max-width:780px}
+.book-list h2{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1.6rem}
+.nav-footer{border-top:1px solid var(--line);font-size:.82rem;background:var(--paper)}
+@media(max-width:900px){.project-index{grid-template-columns:repeat(2,1fr)}.home-hero{gap:1.5rem}.cartoon-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){#quarto-document-content{padding-inline:1rem;padding-top:1rem}.home-hero{grid-template-columns:1fr;padding:1rem 0 2rem}.hero-copy h1{font-size:4.2rem}.hero-cartoon{max-width:330px}.project-index,.cartoon-grid{grid-template-columns:1fr}.track{grid-template-columns:1.7rem 1fr}.track audio,.track-links{grid-column:2}.project-index>a{min-height:155px}}
+
+/* Karhu & Perkele bilingual lyric sheets */
+.lyric-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 0 1.8rem;color:var(--muted);font-size:.84rem;max-width:980px}
+.lyric-top a,.lyric-bottom a,.lyrics-link{font-weight:650}
+.lyric-player{max-width:980px;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.88rem}
+.lyric-player audio{width:min(100%,360px);height:40px}
+.lyric-note{font-size:.87rem;line-height:1.55;color:var(--muted);max-width:760px;margin:1.1rem 0 1.85rem}
+.lyric-columns,.lyric-pair{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(1.25rem,4vw,3rem);max-width:980px}
+.lyric-columns{font-size:.78rem;text-transform:uppercase;letter-spacing:.10em;font-weight:750;color:var(--accent);padding:.85rem 0;border-bottom:1px solid var(--line)}
+.lyric-stanza{max-width:980px;padding:1.45rem 0;border-bottom:1px solid var(--line)}
+.lyric-stanza h2{font:650 .8rem/1.35 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
+.lyric-language p{font:1.14rem/1.7 Georgia,serif;margin:0;overflow-wrap:break-word}
+.lyric-language[lang=en]{border-left:1px solid var(--line);padding-left:clamp(1rem,3vw,2rem)}
+.lyric-stanza.chorus{background:var(--soft);padding:1.35rem;border:0;margin:1.15rem 0;border-radius:3px}
+.mobile-language{display:none}
+.lyric-bottom{display:flex;justify-content:space-between;gap:1rem;max-width:980px;margin:2.25rem 0;font-size:.9rem}
+@media(max-width:620px){.lyric-columns{display:none}.lyric-pair{grid-template-columns:1fr;row-gap:1.2rem}.lyric-language[lang=en]{padding:0;border:0}.mobile-language{display:block;font:650 .7rem/1.5 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}.lyric-stanza{padding:1.3rem 0}.lyric-language p{font-size:1.06rem}.lyric-top{align-items:flex-start;flex-direction:column;gap:.3rem}.lyric-player{gap:.65rem}}
+
+/* Editorial cartoon gallery */
+.cartoon-card .cartoon-open{padding:0;display:block;width:100%;border:1px solid var(--line);background:#fff;cursor:zoom-in;border-radius:2px}
+.cartoon-frame{position:relative;overflow:hidden}
+.cartoon-card .cartoon-open img{aspect-ratio:1/1.08;object-fit:contain;padding:.35rem;border:0;display:block;width:100%;height:auto}
+.cartoon-card .cartoon-open:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cartoon-card figcaption{line-height:1.4}
+.cartoon-card figcaption strong{font-size:1.2rem}
+.artwork-stamp{pointer-events:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-18deg);white-space:nowrap;z-index:2;font-family:system-ui,sans-serif;font-size:clamp(.8rem,1.7vw,1.25rem);letter-spacing:.12em;font-weight:850;line-height:1;padding:.43em .7em;border:3px double currentColor;border-radius:3px;background:rgba(255,255,255,.79);color:#82502c;opacity:.9;box-shadow:0 0 0 2px rgba(255,255,255,.48)}
+.artwork-stamp[hidden]{display:none}
+.rejected-stamp{font-weight:900;color:#b51d25;background:rgba(255,250,250,.8);border:4px double currentColor;transform:translate(-50%,-50%) rotate(-18deg);letter-spacing:.16em}
+.review figcaption span{color:#82502c;font-weight:650}
+.rejected figcaption span{color:#b51d25;font-weight:700}
+.cartoon-viewer{position:relative;border:none;border-radius:4px;max-width:min(94vw,950px);max-height:94vh;padding:2.2rem 1.2rem .8rem;background:var(--paper);box-shadow:0 20px 60px #0005;color:var(--ink)}
+.cartoon-viewer::backdrop{background:rgba(30,27,23,.78)}
+.viewer-art{display:flex;justify-content:center;background:white}
+.viewer-art img{display:block;max-height:77vh;max-width:100%;object-fit:contain}
+.viewer-art .artwork-stamp{font-size:clamp(1rem,4vw,2.6rem)}
+.viewer-close{position:absolute;top:.15rem;right:.4rem;z-index:3;border:0;background:transparent;color:var(--ink);font-size:1.8rem;line-height:1.15;cursor:pointer}
+#viewer-caption{text-align:center;font:600 1.15rem Georgia,serif;margin:.65rem 0 .15rem}
+
+/* A Life of Desmond book reader */
+.book-preview{display:grid;grid-template-columns:minmax(215px,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(1.5rem,4vw,3rem);max-width:1040px;border:1px solid var(--line);background:var(--soft);margin:1.5rem 0 2.4rem;padding:clamp(1.1rem,3vw,2rem)}
+.book-preview-copy h3{font-size:2rem;margin:0 0 .4rem}
+.book-edition{color:var(--accent);font-weight:650;font-size:.85rem}
+.book-preview-copy>p{line-height:1.6;font-size:.95rem;color:var(--muted)}
+.book-controls{margin-top:1.25rem;display:flex;flex-direction:column;gap:.55rem}
+.book-controls label{font-size:.78rem;font-weight:650;color:var(--muted)}
+.book-controls select{appearance:auto;width:100%;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.6rem;font-size:.85rem}
+.book-pagination{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.book-pagination button{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.48rem .68rem;font-weight:650;cursor:pointer}
+.book-pagination button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.book-pagination button:disabled{opacity:.45;cursor:default}
+.book-page-frame{display:flex;justify-content:center;min-width:0}
+.book-page-frame img{display:block;background:white;width:100%;max-width:415px;aspect-ratio:6/7;object-fit:contain;border:1px solid var(--line);box-shadow:0 6px 18px #0002}
+@media(max-width:680px){.book-preview{grid-template-columns:1fr}.book-page-frame{grid-row:1}.book-page-frame img{max-width:320px}}
+
+/* Albums and fictional press archive */
+.album-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.2rem 0 3rem}
+.album-card{display:flex;flex-direction:column;text-decoration:none!important;color:var(--ink)!important;border:1px solid var(--line);background:#fff;padding:1rem;gap:1rem;min-width:0}
+.album-card img{width:100%;aspect-ratio:1;object-fit:contain;background:#f5f2eb}
+.album-card h2{font-size:1.45rem;margin:.1rem 0}
+.album-card-title{font:italic 1.15rem Georgia,serif;margin:.35rem 0}
+.album-card p{margin:.4rem 0;color:var(--muted)}
+.album-card-link{color:var(--accent);font-weight:650}
+.album-card:hover{border-color:var(--accent)}
+.album-art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:.8rem 0 2rem}
+.album-art-grid figure{margin:0;min-width:0}
+.album-art-grid img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#f6f3ed;border:1px solid var(--line);display:block}
+.album-art-grid figcaption{color:var(--muted);font-size:.85rem;margin-top:.3rem;line-height:1.35}
+.album-review-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;max-width:620px;margin:1.3rem 0 2rem}
+.album-review-pair a{display:flex;flex-direction:column;align-items:center;gap:.35rem;font-size:.85rem}
+.album-review-pair img{width:100%;height:auto;border:1px solid var(--line)}
+.newspaper-scan{max-width:800px;margin:1rem auto}
+.newspaper-scan img{width:100%;height:auto;border:1px solid var(--line)}
+.newspaper-clipping{background:#f6edda;border:1px solid #d3c4a9;color:#2e2923;max-width:850px;margin:2rem auto;padding:clamp(1.3rem,4vw,3rem);font-family:Georgia,serif}
+.newspaper-masthead{text-align:center;font-weight:800;font-size:clamp(1.8rem,5vw,3.3rem);line-height:1.15;margin:0 auto .6rem;letter-spacing:-.04em}
+.newspaper-dateline{border-top:3px double #302a22;border-bottom:1px solid #302a22;display:flex;justify-content:space-between;gap:.75rem;padding:.35rem 0;font:600 .82rem Georgia,serif}
+.newspaper-clipping h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.05;margin:1rem 0 .55rem;border:0}
+.newspaper-deck{font-size:1.13rem;margin-bottom:1rem}
+.newspaper-clipping figure{margin:1rem 0}
+.newspaper-clipping figure img{width:100%;max-height:370px;object-fit:contain;filter:grayscale(100%);display:block;background:#fff}
+.newspaper-clipping figcaption{font-size:.78rem;line-height:1.3;margin-top:.35rem;font-style:italic}
+.newspaper-copy{columns:2;column-gap:2rem;column-rule:1px solid #cabc9f;line-height:1.55}
+.newspaper-copy p{break-inside:avoid}
+.newspaper-fiction{font:600 .75rem system-ui,sans-serif;color:#6e5d48;border-top:1px solid #ab9d86;padding-top:.6rem;margin:1.3rem 0 0;text-align:center}
+@media(max-width:640px){.album-card-grid{grid-template-columns:1fr}.album-art-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.newspaper-copy{columns:1}}
+
+/* Album images stay at or below half the viewport, including single-column layouts. */
+img[src*="assets/music/art/"]:not([src*="/review-"]) {
+  max-width: min(100%, 50vw);
+  box-sizing: border-box;
+  height: auto;
+}
+.album-card img { align-self: center; }
+.album-art-grid img, .newspaper-clipping figure img { margin-inline: auto; }
+.album-card img { max-width: min(100%, 50vw, 220px); }
