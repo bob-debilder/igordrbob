@@ -1,0 +1,55 @@
+---
+title: "Perkele! Polkka"
+subtitle: "Perkele! Polka"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 02 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Perkele! Polkka demo"><source src="../assets/music/KP-0001-Perkele-Polkka.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0001-Perkele-Polkka.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Lähdin metsään hiihtämään,<br>
+Karhu tuli vastaan.<br>
+Sukset menivät poikki vaan,<br>
+Nyt mä kävelen taas.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I went skiing in the forest,<br>
+A bear came towards me.<br>
+My skis simply broke,<br>
+Now I&#x27;m walking again.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Lähdin kylään soittamaan,<br>
+Kansa juoksi pakoon.<br>
+Hanuri hajos, soitin vaan,<br>
+Kylä vaikeni taas.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I went to the village to play,<br>
+Everyone ran away.<br>
+My accordion broke, but I kept playing.<br>
+The village fell silent again.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Karhu alkoi laskea,<br>
+Yksi, kaksi, kolme.<br>
+Minä huudahdin: kaksi vaan!<br>
+Karhu aloitti taas.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Karhu began counting,<br>
+One, two, three.<br>
+I shouted: only two!<br>
+Karhu started again.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Joensuuhun tultiin taas,<br>
+Sali oli tyhjä.<br>
+Esitimme sen uudestaan,<br>
+Vain me taputimme.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>We came back to Joensuu,<br>
+The hall was empty.<br>
+We played it again,<br>
+Only we applauded.</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after each verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Perkele, perkele,<br>
+Taas meni pieleen!<br>
+Perkele, perkele,<br>
+Polkka jäi mieleen!<br>
+Yksi, kaksi, yksi, kaksi,<br>
+Ei me osata soittaa.<br>
+Perkele, perkele,<br>
+Aina kannattaa koittaa!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Damn it, damn it,<br>
+Everything went wrong again!<br>
+Damn it, damn it,<br>
+The polka stuck in my head!<br>
+One, two, one, two,<br>
+We don&#x27;t know how to play.<br>
+Damn it, damn it,<br>
+It&#x27;s always worth trying!</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-01.html">← Track 01</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-03.html">Track 03 →</a></nav>
+```

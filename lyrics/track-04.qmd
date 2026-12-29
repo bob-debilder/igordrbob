@@ -1,0 +1,47 @@
+---
+title: "Marraskuun viimeinen olut"
+subtitle: "The Last Beer of November"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 04 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Marraskuun viimeinen olut demo"><source src="../assets/music/KP-0005-Marraskuun-viimeinen-olut.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0005-Marraskuun-viimeinen-olut.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Jääkaapin ovi aukesi,<br>
+Yksi pullo siellä seisoi.<br>
+Luulin sen kestävän kauan,<br>
+Joulukuun alkuun asti.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I opened the refrigerator door,<br>
+One lonely bottle stood inside.<br>
+I thought it would last a long time,<br>
+Until the beginning of December.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Rakkaani lähti jo eilen,<br>
+Sanoi ettei enää palaa.<br>
+Olut sentään jäi mun luokse,<br>
+Mietin kumpaa kaipaisin.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>My darling left me yesterday,<br>
+Said she wasn&#x27;t coming back.<br>
+At least my beer stayed with me,<br>
+I wondered which one I would miss.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Korkki lensi lattialle,<br>
+Kaadoin viimeisenkin tilkan.<br>
+Katsoin lasin pohjaa kauan,<br>
+Tyhjä oli sekin nyt.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The bottle cap flew onto the floor,<br>
+I poured out the very last drop.<br>
+I stared for ages at the bottom of my glass,<br>
+It, too, was empty now.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Kalenteriin sitten katsoin,<br>
+Marraskuun viimeinen päivä.<br>
+Huomenna alkaa joulukuu,<br>
+Selviänkö yhden yön?</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Then I looked at the calendar,<br>
+The last day of November.<br>
+December begins tomorrow,<br>
+Can I survive one night?</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after verses 1–3)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Marraskuun viimeinen olut,<br>
+Olit ainoa lohtuni.<br>
+Rakkaani jo eilen lähti,<br>
+Nyt sä lähdet sinäkin.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The last beer of November,<br>
+You were my only consolation.<br>
+My darling left me yesterday,<br>
+And now you&#x27;re leaving me too.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-03.html">← Track 03</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-05.html">Track 05 →</a></nav>
+```

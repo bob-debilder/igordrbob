@@ -1,0 +1,32 @@
+---
+title: "The Elephant in the Recording Studio"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 08 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="The Elephant in the Recording Studio demo"><source src="../assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>We carried in a microphone<br>
+And thought we were recording alone<br>
+A cymbal rang, a floorboard creaked<br>
+The engineer became intrigued.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>There&#x27;s an elephant in the studio<br>
+We have no footage of the show<br>
+The kick drum shook the plaster loose<br>
+And Gerald blamed the mixing booth.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>The engineer turned channel three<br>
+Up just as loud as loud could be<br>
+A shadow took the headphones off<br>
+And all we captured was a cough.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>Gerald plucked his new banjo<br>
+And asked if we could play it slow<br>
+The snare came in on beats two, four<br>
+A crack appeared across the floor.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>They mixed the record late that night<br>
+The levels all appeared just right<br>
+The kick drum made the needle jump<br>
+The album ends with one low thump.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-07.html">← Previous track</a> <a href="desmond-09.html">Next track →</a></div>
+```

@@ -1,0 +1,47 @@
+---
+title: "Sauna keskiyöllä"
+subtitle: "Sauna at Midnight"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 07 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Sauna keskiyöllä demo"><source src="../assets/music/KP-0007-Sauna-keskiyolla.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0007-Sauna-keskiyolla.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Kello löi jo kaksitoista,<br>
+Sauna kuuma, olut kylmää.<br>
+Naapurin rouva tuli myös,<br>
+Pyyhe putos lattialle.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The clock had just struck midnight,<br>
+The sauna hot, the beer cold.<br>
+The neighbour&#x27;s wife came too,<br>
+And my towel fell to the floor.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Rouva katsoi aivan pitkään,<br>
+Sanoi: lisää löylyä nyt!<br>
+Minä tartuin kauhan varteen,<br>
+Karhu huusi: se on vihta!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The lady took a rather long look,<br>
+Said: more steam, please!<br>
+I reached for the ladle handle,<br>
+Karhu shouted: that&#x27;s the sauna whisk!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Rouva kuiskas pimeässä,<br>
+&quot;Tule vähän lähemmäksi.&quot;<br>
+Joku istui suoraan syliin,<br>
+Karhu, liki sata kiloo!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The lady whispered in the darkness,<br>
+&quot;Come a little closer.&quot;<br>
+Someone sat directly on my lap,<br>
+Karhu, nearly a hundred kilos!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Aamun tullen rouva lähti,<br>
+Karhu jäi mun kainalooni.<br>
+Pyyhe löytyi vasta sitten,<br>
+Karhun alta, litimärkä.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>When morning came, the lady left,<br>
+Karhu remained in my embrace.<br>
+Only then did I find my towel,<br>
+Under Karhu, soaking wet.</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after each verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Löylyä ja lempeä vaan!<br>
+Pyyhkeet pois ja lauteet notkuu!<br>
+Kummat posket punoittaa nyt?<br>
+Sitä me ei kyselläkään!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>More steam and a little loving!<br>
+Towels off and benches sagging!<br>
+Which cheeks are turning red?<br>
+We&#x27;d better not ask!</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-06.html">← Track 06</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-08.html">Track 08 →</a></nav>
+```

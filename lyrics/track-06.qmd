@@ -1,0 +1,47 @@
+---
+title: "Korpin laulu"
+subtitle: "Song of the Raven"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 06 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Korpin laulu demo"><source src="../assets/music/KP-0002-Korpin-laulu.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0002-Korpin-laulu.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Korppi lentää metsän yllä,<br>
+Ilta saapuu järven rantaan.<br>
+Ei se meille laula koskaan,<br>
+Miksi silti kuuntelemme?</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The raven flies above the forest,<br>
+Evening comes to the lakeshore.<br>
+It never sings for us,<br>
+Yet why do we listen?</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Jäljet jäävät hangen pintaan,<br>
+Tuuli pyyhkii ne pois yöllä.<br>
+Ei se tietä meiltä kysy,<br>
+Silti kuljemme sen perään.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Footprints remain upon the snow,<br>
+The wind wipes them away at night.<br>
+It never asks us for directions,<br>
+Yet still we follow it.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Laulamme me korpin kanssa,<br>
+Korppi vastaa meille kerran.<br>
+Sitten lentää kauas meistä,<br>
+Ehkä sävel oli väärä.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>We sing together with the raven,<br>
+The raven answers us just once.<br>
+Then it flies far away from us,<br>
+Perhaps the note was wrong.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Korppi lentää metsän yllä,<br>
+Ilta saapuu järven rantaan.<br>
+Ei se meille laula koskaan,<br>
+Miksi silti kuuntelemme?</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The raven flies above the forest,<br>
+Evening comes to the lakeshore.<br>
+It never sings for us,<br>
+Yet why do we listen?</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after each verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Kraa! Kraa! Kraa!<br>
+Korppi meille vastaa.<br>
+Kraa! Kraa! Kraa!<br>
+Emme ymmärrä sanaakaan.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Caw! Caw! Caw!<br>
+The raven answers us.<br>
+Caw! Caw! Caw!<br>
+We don’t understand a word.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-05.html">← Track 05</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-07.html">Track 07 →</a></nav>
+```

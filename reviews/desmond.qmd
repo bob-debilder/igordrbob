@@ -1,0 +1,25 @@
+---
+title: Album review
+subtitle: Desmond and the Disappointments
+---
+
+[← Back to Desmond and the Disappointments](../desmond-and-the-disappointments.html)
+
+```{=html}
+<article class="newspaper-clipping">
+ <p class="newspaper-masthead">The Peachland Post</p>
+ <div class="newspaper-dateline"><span>Arts &amp; Culture</span><span>28 December 2026</span></div>
+ <h2>Local band exceeds unusually modest expectations</h2>
+ <p class="newspaper-deck">Album review: Desmond and the Disappointments — <em>It Could Have Been Worse</em></p>
+ <figure><img src="../assets/music/art/desmond/original-stage.webp" alt="Desmond and the Disappointments presenting their exceedingly long play record"><figcaption>Desmond and the Disappointments. Ella is on drums. Her presence is more audible than visible.</figcaption></figure>
+ <div class="newspaper-copy">
+ <p>Peachland's own Desmond and the Disappointments have released an exceedingly long play record of twelve songs, several of which are distinguishable from one another.</p>
+ <p>Desmond’s bass playing and lead vocals are adequate, Gerald’s ukulele, banjo, and mountain dulcimer are theoretically sound, and Ella’s drumming is more easily heard than seen. Gerald occasionally sings lead.</p>
+ <p>Unlike Finland's Karhu &amp; Perkele, the trio exhibits occasional flashes of musical competence. Unfortunately, these are insufficiently frequent to constitute a recognizable style.</p>
+ <p>The album's title is both an accurate assessment and a reasonable marketing strategy.</p>
+ <p><strong>Rating: 2½ out of 5 stars.</strong></p>
+ <p>The reviewer had expected considerably less.</p>
+ </div>
+ <p class="newspaper-fiction">Fictional mock newspaper review created by Igor &amp; Bob Records — not an actual publication by The Peachland Post</p>
+</article>
+```

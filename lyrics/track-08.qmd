@@ -1,0 +1,47 @@
+---
+title: "Kantelevälikohtaus"
+subtitle: "The Kantele Incident"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 08 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Kantelevälikohtaus demo"><source src="../assets/music/KP-0003-Kantelevalikohtaus.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0003-Kantelevalikohtaus.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Hiljaa soitin kanteletta,<br>
+Karhu näppäili kitaraa.<br>
+Sali oli aivan hiljaa,<br>
+Kaikki sujui liian hyvin.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I played the kantele softly,<br>
+Karhu plucked his guitar.<br>
+The hall was completely silent,<br>
+Everything was going too well.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Pianisti tuli saliin,<br>
+Ei se ollut ohjelmassa.<br>
+Vasen käsi juoksi kovaa,<br>
+Oikea löi minkä ehti.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>A pianist entered the hall,<br>
+That wasn&#x27;t on the programme.<br>
+His left hand raced along,<br>
+His right hand hammered as fast as it could.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Karhu vaihtoi kompin heti,<br>
+Minä soitin niin kuin ennen.<br>
+Koko sali nousi tanssiin,<br>
+En mä tiennyt mitä tehdä.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Karhu immediately changed his rhythm,<br>
+I kept playing as before.<br>
+The whole hall got up to dance,<br>
+I had no idea what to do.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Sali raikui aplodeista,<br>
+Kansa huusi: vielä kerran!<br>
+Pianisti lähti kotiin,<br>
+Sali tyhjeni taas heti.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The hall resounded with applause,<br>
+The audience shouted: one more time!<br>
+The pianist went home,<br>
+And the hall immediately emptied again.</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after verses 2 and 3)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ei, ei, ei!<br>
+Tuo ei ole kantele!<br>
+Hei, hei, hei!<br>
+Mutta kansa tanssii!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>No, no, no!<br>
+That isn&#x27;t a kantele!<br>
+Hey, hey, hey!<br>
+But the audience is dancing!</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-07.html">← Track 07</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-09.html">Track 09 →</a></nav>
+```

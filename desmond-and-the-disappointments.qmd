@@ -1,0 +1,107 @@
+---
+title: Desmond and the Disappointments
+subtitle: Peachland, British Columbia · Igor & Bob Records
+---
+
+[← Music](music.html)
+
+*It Could Have Been Worse* · ELP-001 · Exceedingly Long Play
+
+Unlike Karhu & Perkele, the Disappointments are not spectacularly incompetent. They are merely disappointingly competent.
+
+### The band
+
+- **Desmond** — bass guitar and principal lead vocals.
+- **Gerald** — ukulele, banjo, mountain dulcimer, and occasional lead vocals.
+- **Ella** — drums.
+
+### A brief fictional history
+
+The Disappointments began in Peachland, British Columbia, when three musicians discovered that nobody could agree on what constituted a successful rehearsal. Desmond proposed that they lower their expectations; Gerald proposed a definition of expectations; Ella started playing.
+
+Their exceedingly long play debut, *It Could Have Been Worse*, represents the culmination of several rehearsals and a remarkably modest amount of ambition. They remain considerably better than Karhu & Perkele, a distinction that has not materially improved their reputation. 
+
+
+Twelve original English-language songs, each with four distinct verses and a recurring chorus. The current MP3s are instrumental working demos with a guide melody; lyrics and lead sheets are provisional, pending editorial and performance review.
+
+### Album artwork
+
+```{=html}
+
+<div class="album-art-grid"><figure><a href="assets/music/art/desmond/front.webp" target="_blank" rel="noopener"><img src="assets/music/art/desmond/front.webp" loading="lazy" alt="Alternate front cover"></a><figcaption>Alternate front cover</figcaption></figure><figure><a href="assets/music/art/desmond/original-stage.webp" target="_blank" rel="noopener"><img src="assets/music/art/desmond/original-stage.webp" loading="lazy" alt="Original front-cover concept"></a><figcaption>Original front-cover concept</figcaption></figure><figure><a href="assets/music/art/desmond/back.webp" target="_blank" rel="noopener"><img src="assets/music/art/desmond/back.webp" loading="lazy" alt="Back cover"></a><figcaption>Back cover</figcaption></figure><figure><a href="assets/music/art/desmond/record-label.webp" target="_blank" rel="noopener"><img src="assets/music/art/desmond/record-label.webp" loading="lazy" alt="Record label"></a><figcaption>Record label</figcaption></figure><figure><a href="assets/music/art/desmond/liner-notes.webp" target="_blank" rel="noopener"><img src="assets/music/art/desmond/liner-notes.webp" loading="lazy" alt="Illustrated liner notes"></a><figcaption>Illustrated liner notes</figcaption></figure></div>
+
+```
+
+### Newspaper review
+
+[Read the fictional Peachland Post album review](reviews/desmond.html){.primary-link}
+
+### Track list {#tracks}
+
+```{=html}
+<div class="track-list">
+
+<article class="track">
+ <span class="track-no">01</span><div><h3>Great Expectations (Unfortunately)</h3><p>Resigned country-rock · C · 104 BPM</p></div>
+ <audio controls preload="none" aria-label="Great Expectations (Unfortunately) instrumental demo"><source src="assets/music/desmond/ELP-01-great-expectations-unfortunately.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-01.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-01-great-expectations-unfortunately.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-01-great-expectations-unfortunately.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-01-great-expectations-unfortunately.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-01-great-expectations-unfortunately.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">02</span><div><h3>I Can’telope</h3><p>Fruit-market two-step · G · 118 BPM</p></div>
+ <audio controls preload="none" aria-label="I Can’telope instrumental demo"><source src="assets/music/desmond/ELP-02-i-cantelope.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-02.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-02-i-cantelope.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-02-i-cantelope.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-02-i-cantelope.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-02-i-cantelope.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">03</span><div><h3>The Other Side of the Road</h3><p>Pedestrian folk-rock · D · 112 BPM</p></div>
+ <audio controls preload="none" aria-label="The Other Side of the Road instrumental demo"><source src="assets/music/desmond/ELP-03-the-other-side-of-the-road.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-03.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-03-the-other-side-of-the-road.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-03-the-other-side-of-the-road.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-03-the-other-side-of-the-road.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-03-the-other-side-of-the-road.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">04</span><div><h3>Nobody Knows the Trunk I’ve Seen</h3><p>Loping minor-key blues · Dm · 84 BPM</p></div>
+ <audio controls preload="none" aria-label="Nobody Knows the Trunk I’ve Seen instrumental demo"><source src="assets/music/desmond/ELP-04-nobody-knows-the-trunk-ive-seen.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-04.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-04-nobody-knows-the-trunk-ive-seen.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-04-nobody-knows-the-trunk-ive-seen.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-04-nobody-knows-the-trunk-ive-seen.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-04-nobody-knows-the-trunk-ive-seen.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">05</span><div><h3>Which Came First?</h3><p>Overconfident skiffle · F · 126 BPM</p></div>
+ <audio controls preload="none" aria-label="Which Came First? instrumental demo"><source src="assets/music/desmond/ELP-05-which-came-first.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-05.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-05-which-came-first.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-05-which-came-first.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-05-which-came-first.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-05-which-came-first.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">06</span><div><h3>The Grass Is Probably Browner</h3><p>Dry shuffle ballad · Em · 96 BPM</p></div>
+ <audio controls preload="none" aria-label="The Grass Is Probably Browner instrumental demo"><source src="assets/music/desmond/ELP-06-the-grass-is-probably-browner.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-06.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-06-the-grass-is-probably-browner.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-06-the-grass-is-probably-browner.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-06-the-grass-is-probably-browner.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-06-the-grass-is-probably-browner.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">07</span><div><h3>You Can’t Always Get What You Don’t Want</h3><p>Awkward garage folk · A · 108 BPM</p></div>
+ <audio controls preload="none" aria-label="You Can’t Always Get What You Don’t Want instrumental demo"><source src="assets/music/desmond/ELP-07-you-cant-always-get-what-you-dont-want.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-07.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-07-you-cant-always-get-what-you-dont-want.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-07-you-cant-always-get-what-you-dont-want.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-07-you-cant-always-get-what-you-dont-want.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-07-you-cant-always-get-what-you-dont-want.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">08</span><div><h3>The Elephant in the Recording Studio</h3><p>Stomping rhythm-and-blues · Bb · 120 BPM</p></div>
+ <audio controls preload="none" aria-label="The Elephant in the Recording Studio instrumental demo"><source src="assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-08.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-08-the-elephant-in-the-recording-studio.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">09</span><div><h3>I Still Haven’t Found What I Wasn’t Looking For</h3><p>Aimless acoustic ballad · Bm · 90 BPM</p></div>
+ <audio controls preload="none" aria-label="I Still Haven’t Found What I Wasn’t Looking For instrumental demo"><source src="assets/music/desmond/ELP-09-i-still-havent-found-what-i-wasnt-looking-for.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-09.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-09-i-still-havent-found-what-i-wasnt-looking-for.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-09-i-still-havent-found-what-i-wasnt-looking-for.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-09-i-still-havent-found-what-i-wasnt-looking-for.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-09-i-still-havent-found-what-i-wasnt-looking-for.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">10</span><div><h3>The Sound of One Hoof Clapping</h3><p>Sparse lounge swing · G · 76 BPM</p></div>
+ <audio controls preload="none" aria-label="The Sound of One Hoof Clapping instrumental demo"><source src="assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-10.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">11</span><div><h3>Things Can Always Get Worse</h3><p>Uneasily upbeat rockabilly · C · 132 BPM</p></div>
+ <audio controls preload="none" aria-label="Things Can Always Get Worse instrumental demo"><source src="assets/music/desmond/ELP-11-things-can-always-get-worse.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-11.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-11-things-can-always-get-worse.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-11-things-can-always-get-worse.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-11-things-can-always-get-worse.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-11-things-can-always-get-worse.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+ <span class="track-no">12</span><div><h3>It Could Have Been Worse</h3><p>Moderately grand finale · D · 98 BPM</p></div>
+ <audio controls preload="none" aria-label="It Could Have Been Worse instrumental demo"><source src="assets/music/desmond/ELP-12-it-could-have-been-worse.mp3" type="audio/mpeg">Audio not supported.</audio>
+ <div class="track-links"><a class="lyrics-link" href="lyrics/desmond-12.html">Read English lyrics</a> · <a href="assets/music/desmond/ELP-12-it-could-have-been-worse.pdf">Score (PDF)</a> · <a href="assets/music/desmond/ELP-12-it-could-have-been-worse.mid" download>MIDI</a> · <a href="assets/music/desmond/ELP-12-it-could-have-been-worse.mp3" download>MP3</a> · <a href="assets/music/desmond/ELP-12-it-could-have-been-worse.musicxml" download>MusicXML</a></div>
+</article>
+</div>
+```
+
+The album also contains a hidden track by Ella. Nobody has found it.

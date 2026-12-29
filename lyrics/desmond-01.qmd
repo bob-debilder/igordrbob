@@ -1,0 +1,32 @@
+---
+title: "Great Expectations (Unfortunately)"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 01 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Great Expectations (Unfortunately) demo"><source src="../assets/music/desmond/ELP-01-great-expectations-unfortunately.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-01-great-expectations-unfortunately.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-01-great-expectations-unfortunately.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-01-great-expectations-unfortunately.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-01-great-expectations-unfortunately.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>I bought a diary in the spring<br>
+To list the joys the year would bring<br>
+By June I&#x27;d filled the first two lines<br>
+And underlined the warning signs.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>Great expectations, unfortunately<br>
+They never checked with reality<br>
+I planned to go from good to great<br>
+But good was running rather late.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>Gerald said to set a goal<br>
+And write a chart to make me whole<br>
+I drew a line from here to there<br>
+The pencil broke; I left it there.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>I booked a holiday in May<br>
+The forecast said a cloudless day<br>
+The brochure promised sun and sand<br>
+It rained exactly as I planned.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>I set my sights a little low<br>
+To let the years more gently go<br>
+Then found, to nobody&#x27;s surprise<br>
+The ground was lower than my eyes.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-02.html">Next track →</a></div>
+```

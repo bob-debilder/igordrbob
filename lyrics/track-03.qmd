@@ -1,0 +1,47 @@
+---
+title: "Seitsemän päivää Karjalassa"
+subtitle: "Seven Days in Karelia"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 03 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Seitsemän päivää Karjalassa demo"><source src="../assets/music/KP-0008-Seitseman-paivaa-Karjalassa.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0008-Seitseman-paivaa-Karjalassa.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Metsään mentiin maanantaina,<br>
+Saha kiilsi, miehet lauloi.<br>
+Karhu valitsi sen kuusen,<br>
+Minä valitsin sen männyn.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Into the forest we went on Monday,<br>
+The saw shone, the men sang.<br>
+Karhu chose the spruce,<br>
+And I chose the pine.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Tiistai, keskiviikko meni<br>
+Riidellessä, kahvit juoden.<br>
+Torstaina me päätettiin jo:<br>
+Perjantaina tehdään töitä!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Tuesday and Wednesday went by<br>
+Arguing and drinking coffee.<br>
+On Thursday we finally decided:<br>
+On Friday we will get to work!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Perjantaina aamun tullen,<br>
+Saha pantiin kuusta vasten.<br>
+Karhu veti, minä vedin,<br>
+Terä katkesi keskeltä.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>On Friday, when morning came,<br>
+The saw was placed against the spruce.<br>
+Karhu pulled, and I pulled,<br>
+The blade snapped in the middle.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Lauantaina saunottiin me.<br>
+Sunnuntaina pomo kysyi:<br>
+Missä puut? Ne on metsässä!<br>
+Olimme suojelutöissä!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>On Saturday we went to the sauna.<br>
+On Sunday the boss asked:<br>
+Where are the trees? In the forest!<br>
+We were doing conservation work!</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after every verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Hei, hei, vedä! Hei, hei, vedä!<br>
+Yksi vetää, toinen vetää!<br>
+Seitsemän päivää Karjalassa,<br>
+Yhtään puuta ei oo nurin!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Heave, heave! Heave, heave!<br>
+One man pulls, the other pulls!<br>
+Seven days in Karelia,<br>
+Not a single tree is down!</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-02.html">← Track 02</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-04.html">Track 04 →</a></nav>
+```

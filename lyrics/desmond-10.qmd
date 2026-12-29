@@ -1,0 +1,32 @@
+---
+title: "The Sound of One Hoof Clapping"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 10 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="The Sound of One Hoof Clapping demo"><source src="../assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-10-the-sound-of-one-hoof-clapping.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>The crowd was sparse, the room was dim<br>
+A critic said, &#x27;Don&#x27;t count on him&#x27;<br>
+I raised a hoof to praise the set<br>
+And nothing happened to it yet.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>The sound of one hoof clapping<br>
+A distant, thoughtful little thud<br>
+The drummer said it lacked conviction<br>
+The floor replied with one dull thump.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>I waited for the second hoof<br>
+To offer some empirical proof<br>
+But Ella left the building then<br>
+So Gerald counted zero again.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>A scholar sat beside the stage<br>
+And took some notes on half a page<br>
+He measured silence with his pen<br>
+And asked me not to clap again.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>The hall was empty by the end<br>
+I thanked the floor, my only friend<br>
+One hoof was all I had to spare<br>
+The other kept me in my chair.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-09.html">← Previous track</a> <a href="desmond-11.html">Next track →</a></div>
+```

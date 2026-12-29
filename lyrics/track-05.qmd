@@ -1,0 +1,47 @@
+---
+title: "Minne kaikki porot ovat kadonneet?"
+subtitle: "Where Have All the Reindeer Gone?"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 05 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Minne kaikki porot ovat kadonneet? demo"><source src="../assets/music/KP-0006-Minne-kaikki-porot.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0006-Minne-kaikki-porot.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Missä kaikki porot ovat?<br>
+Aitauksessa oli tyhjää.<br>
+Porttiin oli ripustettu<br>
+Kyltti: porot lakossa!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Where are all the reindeer?<br>
+The enclosure was empty.<br>
+Hanging on the gate was<br>
+A sign: reindeer on strike!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ne ovat vetäneet kauan,<br>
+Yötä päivää ilman palkkaa.<br>
+Jäkälä ei riitä enää,<br>
+Nyt ne tahtovat lomaa.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>They&#x27;ve been pulling for a long time,<br>
+Night and day without pay.<br>
+Lichen is no longer enough,<br>
+Now they want a holiday.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Pukki soitti tunturilta,<br>
+Joulun kiire painoi päälle.<br>
+Silloin kuulin vaatimuksen:<br>
+Nelipäiväinen viikko!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Santa called from the fells,<br>
+The Christmas rush was upon him.<br>
+Then I heard their demand:<br>
+A four-day working week!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Itse jouduin vetohommiin,<br>
+Karhu tuli avukseni.<br>
+Vedin rekeä mä tunnin,<br>
+Liityin porojen lakkoon.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I had to do the pulling myself,<br>
+Karhu came to help me.<br>
+I pulled the sleigh for an hour,<br>
+Then I joined the reindeer strike.</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after each verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Porot ovat lakossa!<br>
+Porot ovat lakossa!<br>
+Sopimus on saatava<br>
+Ennen kuin ne palaavat.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The reindeer are on strike!<br>
+The reindeer are on strike!<br>
+An agreement must be reached<br>
+Before they come back.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-04.html">← Track 04</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-06.html">Track 06 →</a></nav>
+```

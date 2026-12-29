@@ -1,0 +1,47 @@
+---
+title: "Hanuristin valitus suunnilleen d-mollissa"
+subtitle: "The Accordionist's Lament in Approximately D Minor"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 11 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Hanuristin valitus suunnilleen d-mollissa demo"><source src="../assets/music/KP-0011-Hanuristin-valitus.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0011-Hanuristin-valitus.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Hanuristi soitti yössä,<br>
+D-mollissa ainakin kai.<br>
+Vasen käsi tiesi siitä,<br>
+oikea ei tiennyt siitä.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The accordionist played at night,<br>
+In D minor, probably.<br>
+His left hand knew about it,<br>
+His right hand had no idea.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Karhu soitti samaa sointuu,<br>
+Perkelekin vaihtoi toiseen.<br>
+Hanuristi vaihtoi mieltä,<br>
+tahti jäi vain entiselleen.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Karhu played the same chord,<br>
+Even Perkele changed to another.<br>
+The accordionist changed his mind,<br>
+Only the beat remained the same.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Yleisöstä joku kysyi:<br>
+olikohan tämä tangoo?<br>
+Hanuristi katsoi kattoon,<br>
+ei hän tiennyt vielä itse.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Someone in the audience asked:<br>
+Was that perhaps a tango?<br>
+The accordionist gazed at the ceiling,<br>
+He did not yet know himself.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Lopultakin loppui ilma,<br>
+palje jäi kuin tyhjä pussi.<br>
+Yleisökin huusi: bravo!<br>
+Ensimmäinen puhdas tauko!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>At last the air ran out,<br>
+The bellows sagged like an empty bag.<br>
+Even the audience shouted bravo!<br>
+The first perfectly executed rest!</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after every verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Sinne päin, ja tänne päin taas,<br>
+suunnilleen se oli molli.<br>
+Jos nuotti menee huti vain,<br>
+sanotaan se jazziksi taas.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Thereabouts, and hereabouts again,<br>
+It was approximately minor.<br>
+If a note happens to miss,<br>
+We shall call it jazz again.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-10.html">← Track 10</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-12.html">Track 12 →</a></nav>
+```

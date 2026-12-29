@@ -1,0 +1,13 @@
+---
+title: Music
+subtitle: Igor & Bob Records
+---
+
+```{=html}
+<div class="album-card-grid">
+
+<a class="album-card" href="karhu-perkele.html" id="karhu-perkele"><img src="assets/music/art/karhu/front.webp" alt="Saunan pimeältä puolelta album cover"><div><h2>Karhu &amp; Perkele</h2><p class="album-card-title">Saunan pimeältä puolelta</p><p>Joensuu’s spectacularly incompetent folk duo</p><span class="album-card-link">Explore album →</span></div></a>
+<a class="album-card" href="desmond-and-the-disappointments.html" id="desmond"><img src="assets/music/art/desmond/front.webp" alt="It Could Have Been Worse album cover"><div><h2>Desmond and the Disappointments</h2><p class="album-card-title">It Could Have Been Worse</p><p>Peachland’s disappointingly competent trio</p><span class="album-card-link">Explore album →</span></div></a>
+
+</div>
+```

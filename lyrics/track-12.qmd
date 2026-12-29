@@ -1,0 +1,47 @@
+---
+title: "Ylimääräinen numero, jota kukaan ei pyytänyt"
+subtitle: "An Encore Nobody Asked For"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 12 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Ylimääräinen numero, jota kukaan ei pyytänyt demo"><source src="../assets/music/KP-0012-Ylimaarainen-numero.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0012-Ylimaarainen-numero.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Yleisö jo kotiin lähti,<br>
+tuolit nostettiin jo pinoon.<br>
+Karhu huusi: vielä yksi!<br>
+Perkele jäi laulamaan taas.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The audience had gone home,<br>
+The chairs were already stacked.<br>
+Karhu shouted: one more!<br>
+And Perkele kept singing.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Oven suussa vahti seisoi,<br>
+avainnippu kädessä jo.<br>
+Hän jo sammutti ne valot,<br>
+me vaan lauloimme lujempaa.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The attendant stood in the doorway,<br>
+Keys already in hand.<br>
+He turned out the lights,<br>
+We simply sang louder.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Karhu lauloi viime säkeen,<br>
+Perkele taas uuden laulun.<br>
+Vahdin silmä alkoi nykii,<br>
+Karhu luuli että itki.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Karhu sang the final verse,<br>
+Perkele started another song.<br>
+The attendant’s eye began to twitch,<br>
+Karhu thought he was weeping.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Lopulta me lähdettiin pois,<br>
+vartija jäi rauhaan yksin.<br>
+Karhulta mä kysyin vielä:<br>
+huomenna kai sama paikka?</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>At last we left,<br>
+The attendant was left in peace.<br>
+I asked Karhu one last question:<br>
+Tomorrow, same place?</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after every verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Vielä yksi, vielä yksi!<br>
+Vaikka kukaan ei oo täällä!<br>
+Vielä yksi, vielä yksi!<br>
+Sitten ehkä päästään kotiin.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>One more, one more!<br>
+Even though nobody is here!<br>
+One more, one more!<br>
+Then perhaps we can go home.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-11.html">← Track 11</a><a href="../karhu-perkele.html#tracks">All tracks</a><span></span></nav>
+```

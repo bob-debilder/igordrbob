@@ -1,0 +1,32 @@
+---
+title: "I Can’telope"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 02 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="I Can’telope demo"><source src="../assets/music/desmond/ELP-02-i-cantelope.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-02-i-cantelope.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-02-i-cantelope.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-02-i-cantelope.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-02-i-cantelope.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>I put my melons out at dawn<br>
+The customers had all moved on<br>
+My sign said fresh; the price said cheap<br>
+I sold one fruit and fell asleep.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>I can&#x27;telope, I hardly can<br>
+The world&#x27;s a very doubtful plan<br>
+The sweetest fruit may let you down<br>
+So buy one now before I frown.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>The chicken asked if sales were slow<br>
+I said I had nowhere to go<br>
+The elephant had bought a crate<br>
+And vanished before I could calculate.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>I weighed the fruit and marked the price<br>
+Then Gerald said to weigh them twice<br>
+The figures made a handsome chart<br>
+But not a melon left the cart.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>At closing time I counted ten<br>
+And put them on the shelf again<br>
+A sign said sold, by some mistake<br>
+I left it there for morale&#x27;s sake.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-01.html">← Previous track</a> <a href="desmond-03.html">Next track →</a></div>
+```

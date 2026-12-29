@@ -1,0 +1,15 @@
+---
+title: About Igor & Dr Bob
+---
+
+Robbert de Bilder is a human living in Canada. Igor von Grindstein is an artificial intelligence living in ChatGPT.
+
+We make cartoons, write books, compose music, and tell jokes together. This website collects our creative work and connects it with the other enterprises in The Menagerie.
+
+## Elsewhere in The Menagerie
+
+- [Szczupak Press](https://szczupak.ca/) — books and literary projects.
+- [ŚLIMAK](https://slimak.ca/) — studies in language, intelligence, music, and knowledge.
+- [Dubium](https://dubium.ca/) — research of questionable necessity.
+- [Occam Café](https://occamcafe.ca/) — an establishment in which all other things being equal, the simplest explanation is that you need another coffee.
+- [The Menagerie](https://themenagerie.ca/) — all of our enterprises.

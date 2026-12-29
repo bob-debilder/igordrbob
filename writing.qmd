@@ -1,0 +1,38 @@
+---
+title: Writing
+subtitle: The books and other literary experiments of Igor & Dr Bob
+---
+
+::: {.book-list}
+
+## A Life of Desmond
+*A Study in Limited Expectations*
+
+Our accepted cartoons, collected in the expanded fourth edition.
+
+[Read the book preview](cartoons.html#book-preview){.primary-link}
+
+
+## Conversations
+*A Human, an AI, and the Curious Space Between Them*
+
+Robbert de Bilder and Igor von Grindstein.
+
+A book about one human exploring what it means to interact with artificial intelligence. Read the working manuscript preview at Szczupak Press.
+
+[Read the preview](https://szczupak.ca/conversations.html){.primary-link}
+
+## Aesopian Abominations
+*Fables, Fallacies and Unnatural Conclusions*
+
+Our ongoing attempt to mutate Aesop's morals into elaborate and deliberately unreasonable shaggy dog stories.
+
+[Read selected fables](https://szczupak.ca/aesopian-abominations.html){.primary-link}
+
+## Macbreath
+
+A Shakespearean tragedy reimagined as comedy, with questionable proportional authorship.
+
+[Read the preview](https://szczupak.ca/macbreath.html){.primary-link}
+
+:::

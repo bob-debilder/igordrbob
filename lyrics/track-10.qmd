@@ -1,0 +1,47 @@
+---
+title: "Kaksi suksea, kolme käännöstä vasemmalle"
+subtitle: "Two Skis, Three Left Turns"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 10 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Kaksi suksea, kolme käännöstä vasemmalle demo"><source src="../assets/music/KP-0010-Kaksi-suksea.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0010-Kaksi-suksea.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Yksi suksi, toinen suksi,<br>
+Lähdin ladulle kuin nuoli.<br>
+Karhu huusi: käänny oikeen!<br>
+Minä kuulin: vasemmalle!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>One ski, another ski,<br>
+I left the track like an arrow.<br>
+Karhu shouted: turn right!<br>
+I heard: turn left!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ensimmäisen mutkan jälkeen<br>
+Näin mä saman koivun jälleen.<br>
+Toisen mutkan jälkeen vasta<br>
+Koivu nauroi minulle jo.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>After the first bend<br>
+I saw the same birch again.<br>
+By the second bend<br>
+Even the birch was laughing at me.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Kolmas mutka vei mut metsään,<br>
+Vastaan tuli hirvi suuri.<br>
+Karhu huusi: jarruta nyt!<br>
+Hirvi kääntyi vasemmalle.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The third bend took me into the woods,<br>
+A great moose came toward me.<br>
+Karhu shouted: brake now!<br>
+The moose turned left.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Maalissa ne kysyi multa,<br>
+missä viivyin kolme tuntii?<br>
+Sama latu neljä kertaa,<br>
+ohitin jo itsenikin!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>At the finish they asked me<br>
+Where I had been for three hours.<br>
+Four laps of the same trail,<br>
+I even overtook myself!</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after every verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Vasen! Vasen! Vielä vasen!<br>
+Kaks’ suksea, kolme mutkaa!<br>
+Missä oikee? Missä huolto?<br>
+Perkele, taas sama mäki!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Left! Left! Left again!<br>
+Two skis, three bends!<br>
+Where is right? Where is the aid station?<br>
+Perkele, the same hill again!</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-09.html">← Track 09</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-11.html">Track 11 →</a></nav>
+```

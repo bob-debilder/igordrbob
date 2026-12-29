@@ -1,0 +1,207 @@
+---
+title: Cartoons
+subtitle: The Igor & Dr Bob collection
+---
+
+Desmond’s pessimism, Gerald’s curiosity, and the occasional intervention by Ella. Our cartoons are signed Igor & Bob.
+
+[Accepted collection](#accepted) · [Accepted alternate versions](#alternate-versions) · [Review copies](#review-copies) · [Rejected artwork](#rejected-artwork)
+
+## A Life of Desmond {#accepted}
+
+*A Study in Limited Expectations* — the expanded fourth edition includes all thirteen accepted cartoons, two accepted alternate versions, and the original album-art appendix.
+
+
+```{=html}
+<section class="book-preview" aria-label="A Life of Desmond book preview" id="book-preview">
+  <div class="book-preview-copy">
+    <h3>Read the book</h3>
+    <p class="book-edition">Expanded fourth edition · Working preview</p>
+    <p>26 pages, including the title page, publication details, Callie Katt’s foreword, the original nine cartoons, four later accepted works, two accepted alternate versions, the album-art appendix, and a back-cover portrait.</p>
+    <p><a class="primary-link" href="assets/desmond-book/A_Life_of_Desmond_Fourth_Edition_Preview.pdf" target="_blank" rel="noopener">Open PDF preview</a></p>
+    <div class="book-controls">
+      <label for="book-page-select">Go to page</label>
+      <select id="book-page-select" aria-label="Go to book page">
+        <option value="0">01 · Cover</option>
+<option value="1">02 · Title page</option>
+<option value="2">03 · Copyright and publication details</option>
+<option value="3">04 · Foreword — Callie Katt</option>
+<option value="4">05 · A Can’telope</option>
+<option value="5">06 · To Show the Gopher It Could Be Done</option>
+<option value="6">07 · The Elephant in the Room</option>
+<option value="7">08 · A Hill to Die On</option>
+<option value="8">09 · A Pronghorn, an Elephant, and a Chicken Walk into a Bar…</option>
+<option value="9">10 · Different Species, Different Expectations</option>
+<option value="10">11 · Which Came First? — The Omelette</option>
+<option value="11">12 · Which Came First? — The Egg Race</option>
+<option value="12">13 · Elephants in Trees</option>
+<option value="13">14 · The Fortune Teller</option>
+<option value="14">15 · Desmond at Occam Café</option>
+<option value="15">16 · Comedi-ant — preferred</option>
+<option value="16">17 · Comedi-ant — accepted engraved version</option>
+<option value="17">18 · Comedi-ant — accepted simplified version</option>
+<option value="18">19 · Gerald’s Road-Crossing Lesson</option>
+<option value="19">20 · Appendix title</option>
+<option value="20">21 · Album cover — version 1</option>
+<option value="21">22 · Album cover — version 2</option>
+<option value="22">23 · Album back cover</option>
+<option value="23">24 · Record label</option>
+<option value="24">25 · Liner notes</option>
+<option value="25">26 · Back cover — Bob, Igor, and Callie</option>
+      </select>
+      <div class="book-pagination">
+        <button type="button" id="book-prev" disabled>← Previous</button>
+        <span id="book-counter" aria-live="polite">1 / 26</span>
+        <button type="button" id="book-next">Next →</button>
+      </div>
+    </div>
+  </div>
+  <div class="book-page-frame">
+    <img id="book-page-image" src="assets/desmond-book/pages/page-00.webp" alt="A Life of Desmond — cover">
+  </div>
+</section>
+<script>
+(() => {
+  const select = document.getElementById("book-page-select");
+  const image = document.getElementById("book-page-image");
+  const prev = document.getElementById("book-prev");
+  const next = document.getElementById("book-next");
+  const counter = document.getElementById("book-counter");
+  const count = select.options.length;
+  const show = n => {
+    n = Math.max(0, Math.min(count - 1, n));
+    select.value = String(n);
+    image.src = "assets/desmond-book/pages/page-" + String(n).padStart(2, "0") + ".webp";
+    image.alt = "A Life of Desmond — " + select.options[n].textContent;
+    prev.disabled = n === 0;
+    next.disabled = n === count - 1;
+    counter.textContent = (n + 1) + " / " + count;
+  };
+  prev.addEventListener("click", () => show(Number(select.value) - 1));
+  next.addEventListener("click", () => show(Number(select.value) + 1));
+  select.addEventListener("change", () => show(Number(select.value)));
+})();
+</script>
+```
+
+## Original nine cartoons
+
+Select any cartoon to enlarge it.
+
+```{=html}
+
+<div class="cartoon-grid">
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge A Can’telope"><img src="assets/cartoons/booklet/01-a-cantelope.webp" alt="A Can’telope" loading="lazy" decoding="async"></button><figcaption><strong>A Can’telope</strong><span>A Life of Desmond · Cartoon 1</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge To Show the Gopher It Could Be Done"><img src="assets/cartoons/booklet/02-to-show-the-gopher-it-could-be-done.webp" alt="To Show the Gopher It Could Be Done" loading="lazy" decoding="async"></button><figcaption><strong>To Show the Gopher It Could Be Done</strong><span>A Life of Desmond · Cartoon 2</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge The Elephant in the Room"><img src="assets/cartoons/booklet/03-the-elephant-in-the-room.webp" alt="The Elephant in the Room" loading="lazy" decoding="async"></button><figcaption><strong>The Elephant in the Room</strong><span>A Life of Desmond · Cartoon 3</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge A Hill to Die On"><img src="assets/cartoons/booklet/04-a-hill-to-die-on.webp" alt="A Hill to Die On" loading="lazy" decoding="async"></button><figcaption><strong>A Hill to Die On</strong><span>A Life of Desmond · Cartoon 4</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge A Pronghorn, an Elephant, and a Chicken Walk into a Bar…"><img src="assets/cartoons/booklet/05-a-pronghorn-an-elephant-and-a-chicken-walk-into-a-bar.webp" alt="A Pronghorn, an Elephant, and a Chicken Walk into a Bar…" loading="lazy" decoding="async"></button><figcaption><strong>A Pronghorn, an Elephant, and a Chicken Walk into a Bar…</strong><span>A Life of Desmond · Cartoon 5</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Different Species, Different Expectations"><img src="assets/cartoons/booklet/06-different-species-different-expectations.webp" alt="Different Species, Different Expectations" loading="lazy" decoding="async"></button><figcaption><strong>Different Species, Different Expectations</strong><span>A Life of Desmond · Cartoon 6</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Which Came First? — The Omelette"><img src="assets/cartoons/booklet/07-which-came-first-the-omelette.webp" alt="Which Came First? — The Omelette" loading="lazy" decoding="async"></button><figcaption><strong>Which Came First? — The Omelette</strong><span>A Life of Desmond · Cartoon 7</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Which Came First? — The Egg Race"><img src="assets/cartoons/booklet/08-which-came-first-the-egg-race.webp" alt="Which Came First? — The Egg Race" loading="lazy" decoding="async"></button><figcaption><strong>Which Came First? — The Egg Race</strong><span>A Life of Desmond · Cartoon 8</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Elephants in Trees"><img src="assets/cartoons/booklet/09-elephants-in-trees.webp" alt="Elephants in Trees" loading="lazy" decoding="async"></button><figcaption><strong>Elephants in Trees</strong><span>A Life of Desmond · Cartoon 9</span></figcaption></figure>
+</div>
+
+```
+
+## Later accepted cartoons
+
+```{=html}
+
+<div class="cartoon-grid">
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Desmond at Occam Café"><img src="assets/cartoons/desmond-at-occam-cafe.png" alt="Desmond drinking coffee at Occam Café." loading="lazy" decoding="async"></button><figcaption><strong>Desmond at Occam Café</strong><span>28 December 2026 · Approved master</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Comedi-ant"><img src="assets/cartoons/comedi-ant.png" alt="Gerald listens to an ant performing comedy while Desmond facehoofs." loading="lazy" decoding="async"></button><figcaption><strong>Comedi-ant</strong><span>28 December 2026 · Preferred facehoof version</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge The Fortune Teller"><img src="assets/cartoons/fortune-teller.webp" alt="Desmond and fortune’s disappointment." loading="lazy" decoding="async"></button><figcaption><strong>The Fortune Teller</strong><span>17 December 2026 · Accepted</span></figcaption></figure>
+<figure class="cartoon-card accepted" data-review-id="RC-014"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge RC-014 — Gerald’s Road-Crossing Lesson"><img src="assets/cartoons/geralds-road-crossing-lesson.webp" alt="Gerald’s Road-Crossing Lesson" loading="lazy" decoding="async"></button><figcaption><strong>RC-014 — Gerald’s Road-Crossing Lesson</strong><span>28 December 2026 · Accepted</span></figcaption></figure>
+</div>
+
+```
+
+## Accepted alternate versions {#alternate-versions}
+
+These earlier Comedi-ant versions were also accepted. The preferred version appears above.
+
+```{=html}
+
+<div class="cartoon-grid">
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Comedi-ant — engraved"><img src="assets/cartoons/versions/comedi-ant-engraved.webp" alt="Comedi-ant — engraved" loading="lazy" decoding="async"></button><figcaption><strong>Comedi-ant — engraved</strong><span>Accepted earlier version · Version 2</span></figcaption></figure>
+<figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Comedi-ant — simplified"><img src="assets/cartoons/versions/comedi-ant-simplified.webp" alt="Comedi-ant — simplified" loading="lazy" decoding="async"></button><figcaption><strong>Comedi-ant — simplified</strong><span>Accepted earlier version · Version 3</span></figcaption></figure>
+</div>
+
+```
+
+For the development of *Comedi-ant*, see [The Art of Leaving Things Out](https://slimak.ca/posts/2026-12-28-comedi-ant/).
+
+## Review copies {#review-copies}
+
+Retained earlier versions and artwork whose approval has not been established. Each is marked REVIEW COPY and assigned a permanent editorial ID. None appears in the homepage rotation.
+
+```{=html}
+
+<div class="cartoon-grid">
+<figure class="cartoon-card review" data-review-id="RC-001"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-001 — Chicken and Melon’s Can’telope Gag"><img src="assets/cartoons/review/chicken-and-melons-cantelope-gag.webp" alt="Chicken and Melon’s Can’telope Gag" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-001 — Chicken and Melon’s Can’telope Gag</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-002"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-002 — Defeatist Pronghorn’s Cantaloupe Stall"><img src="assets/cartoons/review/defeatist-pronghorns-cantaloupe-stall.webp" alt="Defeatist Pronghorn’s Cantaloupe Stall" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-002 — Defeatist Pronghorn’s Cantaloupe Stall</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-003"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-003 — Desmond at Occam Café"><img src="assets/cartoons/review/desmond-at-occam-cafe.webp" alt="Desmond at Occam Café" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-003 — Desmond at Occam Café</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-004"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-004 — Desmond&#x27;s Quiet Coffee at Occam Café"><img src="assets/cartoons/review/desmond-s-quiet-coffee-at-occam-cafe.webp" alt="Desmond&#x27;s Quiet Coffee at Occam Café" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-004 — Desmond&#x27;s Quiet Coffee at Occam Café</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-006"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-006 — Desmond’s Defeatist Cantaloupe Cart"><img src="assets/cartoons/review/desmonds-defeatist-cantaloupe-cart.webp" alt="Desmond’s Defeatist Cantaloupe Cart" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-006 — Desmond’s Defeatist Cantaloupe Cart</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-007"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-007 — Desmond’s Fruit Barrow Mystery"><img src="assets/cartoons/review/desmonds-fruit-barrow-mystery.webp" alt="Desmond’s Fruit Barrow Mystery" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-007 — Desmond’s Fruit Barrow Mystery</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-008"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-008 — Elephant Hidden Behind the Tree"><img src="assets/cartoons/review/elephant-hidden-behind-the-tree.webp" alt="Elephant Hidden Behind the Tree" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-008 — Elephant Hidden Behind the Tree</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-009"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-009 — Gerald Teaches Road Crossing"><img src="assets/cartoons/review/gerald-teaches-road-crossing.webp" alt="Gerald Teaches Road Crossing" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-009 — Gerald Teaches Road Crossing</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-010"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-010 — Gerald and the Egg Race Downhill"><img src="assets/cartoons/review/gerald-and-the-egg-race-downhill.webp" alt="Gerald and the Egg Race Downhill" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-010 — Gerald and the Egg Race Downhill</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-011"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-011 — Gerald and the Egg Race"><img src="assets/cartoons/review/gerald-and-the-egg-race.webp" alt="Gerald and the Egg Race" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-011 — Gerald and the Egg Race</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-012"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-012 — Gerald and the Gopher Cross Safely"><img src="assets/cartoons/review/gerald-and-the-gopher-cross-safely.webp" alt="Gerald and the Gopher Cross Safely" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-012 — Gerald and the Gopher Cross Safely</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-013"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-013 — Gerald’s Crossroads Lesson"><img src="assets/cartoons/review/geralds-crossroads-lesson.webp" alt="Gerald’s Crossroads Lesson" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-013 — Gerald’s Crossroads Lesson</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-015"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-015 — Hidden Elephant Tree Joke"><img src="assets/cartoons/review/hidden-elephant-tree-joke.webp" alt="Hidden Elephant Tree Joke" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-015 — Hidden Elephant Tree Joke</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-016"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-016 — Melancholy Cantaloupe at the Market"><img src="assets/cartoons/review/melancholy-cantaloupe-at-the-market.webp" alt="Melancholy Cantaloupe at the Market" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-016 — Melancholy Cantaloupe at the Market</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-017"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-017 — Pronghorn’s Hidden Elephant Surprise"><img src="assets/cartoons/review/pronghorns-hidden-elephant-surprise.webp" alt="Pronghorn’s Hidden Elephant Surprise" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-017 — Pronghorn’s Hidden Elephant Surprise</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-018"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-018 — Vintage Cartoons: Desmond and the Irrelephant"><img src="assets/cartoons/review/vintage-cartoons-desmond-and-the-irrelephant.webp" alt="Vintage Cartoons: Desmond and the Irrelephant" loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-018 — Vintage Cartoons: Desmond and the Irrelephant</strong><span>Earlier version · Review copy</span></figcaption></figure>
+<figure class="cartoon-card review" data-review-id="RC-019"><button type="button" class="cartoon-open cartoon-frame" data-status="review" aria-label="Enlarge RC-019 — Comedi-ant — original ensemble"><img src="assets/cartoons/review/comedi-ant-original.webp" alt="Original Comedi-ant ensemble cartoon." loading="lazy" decoding="async"><span class="artwork-stamp review-stamp" aria-hidden="true">REVIEW COPY</span></button><figcaption><strong>RC-019 — Comedi-ant — original ensemble</strong><span>Version 1 · Review copy</span></figcaption></figure>
+</div>
+
+```
+
+## Rejected artwork {#rejected-artwork}
+
+
+Rejected artwork is retained for the record, with its permanent ID and a red stamp.
+
+```{=html}
+<div class="cartoon-grid">
+<figure class="cartoon-card rejected" data-review-id="RC-005"><button type="button" class="cartoon-open cartoon-frame" data-status="rejected" aria-label="Enlarge RC-005 — Desmond’s Cantaloupe Market Woes"><img src="assets/cartoons/review/desmonds-cantaloupe-market-woes.webp" alt="Desmond’s Cantaloupe Market Woes" loading="lazy" decoding="async"><span class="artwork-stamp rejected-stamp" aria-hidden="true">REJECTED</span></button><figcaption><strong>RC-005 — Desmond’s Cantaloupe Market Woes</strong><span>Rejected by Dr Bob · 28 December 2026</span></figcaption></figure>
+</div>
+```
+
+
+```{=html}
+<dialog id="cartoon-viewer" class="cartoon-viewer" aria-labelledby="viewer-caption">
+  <button class="viewer-close" type="button" aria-label="Close enlargement">×</button>
+  <div class="viewer-art cartoon-frame">
+    <img id="viewer-image" alt="">
+    <span class="artwork-stamp" id="viewer-stamp" hidden></span>
+  </div>
+  <p id="viewer-caption"></p>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById("cartoon-viewer");
+  const image = document.getElementById("viewer-image");
+  const caption = document.getElementById("viewer-caption");
+  const stamp = document.getElementById("viewer-stamp");
+  for (const button of document.querySelectorAll(".cartoon-open")) {
+    button.addEventListener("click", () => {
+      const source = button.querySelector("img");
+      image.src = source.src;
+      image.alt = source.alt;
+      caption.textContent = button.closest("figure").querySelector("figcaption strong").textContent;
+      const status = button.dataset.status;
+      stamp.hidden = status === "accepted";
+      stamp.textContent = status === "rejected" ? "REJECTED" : status === "review" ? "REVIEW COPY" : "";
+      stamp.className = "artwork-stamp " + status + "-stamp";
+      dialog.showModal();
+    });
+  }
+  dialog.querySelector(".viewer-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+})();
+</script>
+```

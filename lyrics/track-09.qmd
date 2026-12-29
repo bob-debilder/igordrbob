@@ -1,0 +1,32 @@
+---
+title: "Poroni jätti minut ruotsalaisen takia"
+subtitle: "My Reindeer Has Left Me for a Swede"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 09 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Poroni jätti minut ruotsalaisen takia demo"><source src="../assets/music/KP-0004-Poroni-jatti-minut.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0004-Poroni-jatti-minut.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Poroni lähti Ruotsiin, ruotsalaisen matkaan.<br>
+Poroni lähti Ruotsiin, ruotsalaisen matkaan.<br>
+Minulle jäi vain ämpärillinen jäkälää.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>My reindeer went to Sweden with a Swede.<br>
+My reindeer went to Sweden with a Swede.<br>
+All I have left is a bucketful of lichen.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ruotsalainen lupasi sille pehmeän patjan.<br>
+Ruotsalainen lupasi sille pehmeän patjan.<br>
+Minä tarjosin vain lunta ja vanhan viltin.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The Swede promised it a soft mattress.<br>
+The Swede promised it a soft mattress.<br>
+All I offered was snow and an old blanket.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Sain Kiirunasta kortin, siinä luki vain &quot;hej&quot;.<br>
+Sain Kiirunasta kortin, siinä luki vain &quot;hej&quot;.<br>
+Ei sanaakaan suomea, nyt se puhuu ruotsia.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I got a postcard from Kiruna saying only &quot;hej&quot;.<br>
+I got a postcard from Kiruna saying only &quot;hej&quot;.<br>
+Not a word of Finnish; now it speaks Swedish.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ostin uuden poron, mutta sekin lähti pois.<br>
+Ostin uuden poron, mutta sekin lähti pois.<br>
+En kolmatta osta ennen kuin osaan ruotsia.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>I bought another reindeer, but it left me too.<br>
+I bought another reindeer, but it left me too.<br>
+I&#x27;m not buying a third until I can speak Swedish.</p></div></div></section>
+<nav class="lyric-bottom"><a href="track-08.html">← Track 08</a><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-10.html">Track 10 →</a></nav>
+```

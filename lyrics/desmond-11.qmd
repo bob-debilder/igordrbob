@@ -1,0 +1,32 @@
+---
+title: "Things Can Always Get Worse"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 11 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Things Can Always Get Worse demo"><source src="../assets/music/desmond/ELP-11-things-can-always-get-worse.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-11-things-can-always-get-worse.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-11-things-can-always-get-worse.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-11-things-can-always-get-worse.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-11-things-can-always-get-worse.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>The ticket said the train was late<br>
+I found a bench beside the gate<br>
+The bench collapsed, the rain came down<br>
+A taxi took me out of town.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>Things can always get worse<br>
+It&#x27;s my favourite little verse<br>
+If the forecast says fair to fine<br>
+I&#x27;ll bring a coat and queue in line.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>The taxi driver lost his way<br>
+I ended where I started that day<br>
+I asked for change, he shook his head<br>
+At least, I thought, I&#x27;ve found my bed.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>I made a pot of coffee black<br>
+Then found a hole beneath the sack<br>
+A second cup would fix my day<br>
+The handle chose to break away.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>The weather cleared, the sun came out<br>
+A rainbow gave me cause for doubt<br>
+I took my chances in the sun<br>
+And found the rain had just begun.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-10.html">← Previous track</a> <a href="desmond-12.html">Next track →</a></div>
+```

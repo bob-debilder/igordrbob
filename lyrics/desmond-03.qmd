@@ -1,0 +1,32 @@
+---
+title: "The Other Side of the Road"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 03 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="The Other Side of the Road demo"><source src="../assets/music/desmond/ELP-03-the-other-side-of-the-road.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-03-the-other-side-of-the-road.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-03-the-other-side-of-the-road.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-03-the-other-side-of-the-road.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-03-the-other-side-of-the-road.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>A chicken waited by the verge<br>
+For traffic flow to thin and merge<br>
+He taught a gopher, step by step<br>
+Who said he&#x27;d rather stay and prep.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>On the other side of the road<br>
+There is no grand reward bestowed<br>
+It&#x27;s much like here, with different dirt<br>
+And one more chance to get your shirt hurt.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>I watched them cross and wondered why<br>
+The destination looked so dry<br>
+Gerald announced a theorem proved<br>
+The gopher asked if lunch had moved.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>From where I stood the view was fine<br>
+A verge, a ditch, a painted line<br>
+The chicken crossed to make his case<br>
+And found the same familiar place.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>The gopher dug beneath the lane<br>
+And reached the other side again<br>
+He asked what all the fuss was for<br>
+Then quietly dug himself a door.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-02.html">← Previous track</a> <a href="desmond-04.html">Next track →</a></div>
+```

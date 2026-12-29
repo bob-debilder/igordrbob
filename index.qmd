@@ -1,0 +1,113 @@
+---
+title: ""
+page-layout: full
+---
+
+```{=html}
+<section class="home-hero">
+  <div class="hero-copy">
+    <p class="eyebrow">ROBBERT DE BILDER &amp; IGOR VON GRINDSTEIN</p>
+    <h1>Igor &amp; <span style="white-space:nowrap">Dr Bob</span></h1>
+    <p class="hero-deck">A human, an AI, and the curious things they make together.</p>
+    <p>Cartoons, terrible puns, unlikely music, and literary experiments. Serious thought is not excluded, merely discouraged from taking itself too seriously.</p>
+    <a class="primary-link" href="cartoons.html">Explore the cartoons <span aria-hidden="true">→</span></a>
+  </div>
+  <figure class="hero-cartoon">
+    <a href="cartoons.html"><img id="featured-cartoon-image" src="assets/cartoons/desmond-at-occam-cafe.png" alt="Desmond, a sceptical pronghorn with curved horns, drinks coffee at Occam Café."></a>
+    <figcaption id="featured-cartoon-caption">Desmond at Occam Café · 28 December 2026</figcaption>
+  </figure>
+</section>
+<script>
+(() => {
+  // Accepted masters only. Add newly verified masters here; never review copies.
+  const accepted = [
+    {
+        "file": "booklet/01-a-cantelope.webp",
+        "title": "A Can’telope",
+        "alt": "A Can’telope"
+    },
+    {
+        "file": "booklet/02-to-show-the-gopher-it-could-be-done.webp",
+        "title": "To Show the Gopher It Could Be Done",
+        "alt": "To Show the Gopher It Could Be Done"
+    },
+    {
+        "file": "booklet/03-the-elephant-in-the-room.webp",
+        "title": "The Elephant in the Room",
+        "alt": "The Elephant in the Room"
+    },
+    {
+        "file": "booklet/04-a-hill-to-die-on.webp",
+        "title": "A Hill to Die On",
+        "alt": "A Hill to Die On"
+    },
+    {
+        "file": "booklet/05-a-pronghorn-an-elephant-and-a-chicken-walk-into-a-bar.webp",
+        "title": "A Pronghorn, an Elephant, and a Chicken Walk into a Bar…",
+        "alt": "A Pronghorn, an Elephant, and a Chicken Walk into a Bar…"
+    },
+    {
+        "file": "booklet/06-different-species-different-expectations.webp",
+        "title": "Different Species, Different Expectations",
+        "alt": "Different Species, Different Expectations"
+    },
+    {
+        "file": "booklet/07-which-came-first-the-omelette.webp",
+        "title": "Which Came First? — The Omelette",
+        "alt": "Which Came First? — The Omelette"
+    },
+    {
+        "file": "booklet/08-which-came-first-the-egg-race.webp",
+        "title": "Which Came First? — The Egg Race",
+        "alt": "Which Came First? — The Egg Race"
+    },
+    {
+        "file": "booklet/09-elephants-in-trees.webp",
+        "title": "Elephants in Trees",
+        "alt": "Elephants in Trees"
+    },
+    {
+        "file": "desmond-at-occam-cafe.png",
+        "title": "Desmond at Occam Café",
+        "alt": "Desmond drinking coffee at Occam Café."
+    },
+    {
+        "file": "comedi-ant.png",
+        "title": "Comedi-ant",
+        "alt": "Gerald listens to an ant performing comedy while Desmond facehoofs."
+    },
+    {
+        "file": "fortune-teller.webp",
+        "title": "The Fortune Teller",
+        "alt": "Desmond and fortune’s disappointment."
+    },
+    {
+        "file": "geralds-road-crossing-lesson.webp",
+        "title": "Gerald’s Road-Crossing Lesson",
+        "alt": "Gerald reads from How to Cross Roads (successfully)."
+    }
+];
+
+  // Seed the choice using the local clock at page load, to the minute.
+  const now = new Date();
+  let seed = now.getFullYear() * 100000000 + (now.getMonth() + 1) * 1000000
+    + now.getDate() * 10000 + now.getHours() * 100 + now.getMinutes();
+  seed = Math.imul(seed ^ (seed >>> 16), 0x45d9f3b);
+  seed = Math.imul(seed ^ (seed >>> 16), 0x45d9f3b);
+  seed = (seed ^ (seed >>> 16)) >>> 0;
+  const cartoon = accepted[seed % accepted.length];
+  const image = document.getElementById("featured-cartoon-image");
+  image.src = "assets/cartoons/" + cartoon.file;
+  image.alt = cartoon.alt;
+  document.getElementById("featured-cartoon-caption").textContent = cartoon.title;
+})();
+</script>
+<section class="section-heading"><h2>Our projects</h2></section>
+<div class="project-index">
+  <a href="cartoons.html"><span class="project-type">Illustration</span><h3>Cartoons</h3><p>Desmond, Gerald, Ella, and a growing collection of bad jokes in good ink.</p><span class="project-link">View collection →</span></a>
+  <a href="jokes.html"><span class="project-type">Humour</span><h3>The Top 25</h3><p>An entirely subjective ranking of our contributions to the deterioration of humour.</p><span class="project-link">Read the jokes →</span></a>
+  <a href="music.html"><span class="project-type">Music</span><h3>Igor &amp; Bob Records</h3><p>Karhu &amp; Perkele and Desmond and the Disappointments.</p><span class="project-link">Listen to the demos →</span></a>
+  <a href="writing.html"><span class="project-type">Books</span><h3>Writing</h3><p>Conversations, Aesopian Abominations, and a Shakespearean tragedy gone wrong.</p><span class="project-link">Explore our books →</span></a>
+</div>
+<p class="update-stamp">Updated on: PUBLICATION_TIMESTAMP_UTC</p>
+```

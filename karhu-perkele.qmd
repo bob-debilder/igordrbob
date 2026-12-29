@@ -1,0 +1,111 @@
+---
+title: Karhu & Perkele
+subtitle: Joensuu, Finland · Igor & Bob Records
+---
+
+[← Music](music.html)
+
+*Saunan pimeältä puolelta — Songs from the Dark Side of the Sauna* · KP-LP-0001
+
+Karhu and Perkele were objectively the worst musicians ever to emerge from Joensuu, Finland. *Melankoliaa, metsää ja kirosanoja.* Melancholy, forests, and swearwords.
+
+Fictional 1978 album. Twelve original instrumental or synthetic voice-guide demonstrations; final human performances are pending.
+
+### Album artwork
+
+```{=html}
+
+<div class="album-art-grid"><figure><a href="assets/music/art/karhu/front.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/front.webp" loading="lazy" alt="Front cover"></a><figcaption>Front cover</figcaption></figure><figure><a href="assets/music/art/karhu/back.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/back.webp" loading="lazy" alt="Back cover"></a><figcaption>Back cover</figcaption></figure><figure><a href="assets/music/art/karhu/labels.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/labels.webp" loading="lazy" alt="Vinyl labels — sides A and B"></a><figcaption>Vinyl labels — sides A and B</figcaption></figure></div>
+
+```
+
+### Historical photographs
+
+Fictional photographs from the duo’s history.
+
+```{=html}
+
+<div class="album-art-grid"><figure><a href="assets/music/art/karhu/joensuu-1955.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/joensuu-1955.webp" loading="lazy" alt="Joensuu, 1955"></a><figcaption>Joensuu, 1955</figcaption></figure><figure><a href="assets/music/art/karhu/joensuu-1978.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/joensuu-1978.webp" loading="lazy" alt="Joensuu, 1978"></a><figcaption>Joensuu, 1978</figcaption></figure><figure><a href="assets/music/art/karhu/kantele-concern.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/kantele-concern.webp" loading="lazy" alt="Karhu’s kantele and Perkele’s concern"></a><figcaption>Karhu’s kantele and Perkele’s concern</figcaption></figure><figure><a href="assets/music/art/karhu/accordion-performance.webp" target="_blank" rel="noopener"><img src="assets/music/art/karhu/accordion-performance.webp" loading="lazy" alt="Onstage with accordion"></a><figcaption>Onstage with accordion</figcaption></figure></div>
+
+```
+
+### Newspaper review
+
+[Read the fictional 1978 Karjalainen review — Finnish and English](reviews/karhu.html){.primary-link}
+
+```{=html}
+<div class="album-review-pair">
+<a href="reviews/karhu.html#finnish"><img src="assets/music/art/karhu/review-finnish.webp" loading="lazy" alt="Fictional Finnish newspaper review"><span>Finnish original</span></a>
+<a href="reviews/karhu.html#english"><img src="assets/music/art/karhu/review-english.webp" loading="lazy" alt="Fictional review in English"><span>English translation</span></a>
+</div>
+```
+
+### Track list {#tracks}
+
+```{=html}
+
+<div class="track-list">
+
+<article class="track">
+  <span class="track-no">01</span><div><h3>Karhu, joka ei suostunut tanssimaan</h3><p>The Bear Who Wouldn&#x27;t Dance</p></div>
+  <audio controls preload="none" aria-label="Karhu, joka ei suostunut tanssimaan"><source src="assets/music/KP-0009-Karhu-joka-ei-tanssinut.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0009-Karhu-joka-ei-tanssinut.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-01.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0009-Karhu-joka-ei-tanssinut.mid" download>MIDI</a> · <a href="assets/music/KP-0009-Karhu-joka-ei-tanssinut.mp3" download>MP3</a> · <a href="assets/music/KP-0009-Karhu-joka-ei-tanssinut.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">02</span><div><h3>Perkele! Polkka</h3><p>Perkele! Polka</p></div>
+  <audio controls preload="none" aria-label="Perkele! Polkka"><source src="assets/music/KP-0001-Perkele-Polkka.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0001-Perkele-Polkka.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-02.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0001-Perkele-Polkka.mid" download>MIDI</a> · <a href="assets/music/KP-0001-Perkele-Polkka.mp3" download>MP3</a> · <a href="assets/music/KP-0001-Perkele-Polkka.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">03</span><div><h3>Seitsemän päivää Karjalassa</h3><p>Seven Days in Karelia</p></div>
+  <audio controls preload="none" aria-label="Seitsemän päivää Karjalassa"><source src="assets/music/KP-0008-Seitseman-paivaa-Karjalassa.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0008-Seitseman-paivaa-Karjalassa.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-03.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0008-Seitseman-paivaa-Karjalassa.mid" download>MIDI</a> · <a href="assets/music/KP-0008-Seitseman-paivaa-Karjalassa.mp3" download>MP3</a> · <a href="assets/music/KP-0008-Seitseman-paivaa-Karjalassa.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">04</span><div><h3>Marraskuun viimeinen olut</h3><p>The Last Beer of November</p></div>
+  <audio controls preload="none" aria-label="Marraskuun viimeinen olut"><source src="assets/music/KP-0005-Marraskuun-viimeinen-olut.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0005-Marraskuun-viimeinen-olut.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-04.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0005-Marraskuun-viimeinen-olut.mid" download>MIDI</a> · <a href="assets/music/KP-0005-Marraskuun-viimeinen-olut.mp3" download>MP3</a> · <a href="assets/music/KP-0005-Marraskuun-viimeinen-olut.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">05</span><div><h3>Minne kaikki porot ovat kadonneet?</h3><p>Where Have All the Reindeer Gone?</p></div>
+  <audio controls preload="none" aria-label="Minne kaikki porot ovat kadonneet?"><source src="assets/music/KP-0006-Minne-kaikki-porot.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0006-Minne-kaikki-porot.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-05.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0006-Minne-kaikki-porot.mid" download>MIDI</a> · <a href="assets/music/KP-0006-Minne-kaikki-porot.mp3" download>MP3</a> · <a href="assets/music/KP-0006-Minne-kaikki-porot.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">06</span><div><h3>Korpin laulu</h3><p>Song of the Raven</p></div>
+  <audio controls preload="none" aria-label="Korpin laulu"><source src="assets/music/KP-0002-Korpin-laulu.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0002-Korpin-laulu.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-06.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0002-Korpin-laulu.mid" download>MIDI</a> · <a href="assets/music/KP-0002-Korpin-laulu.mp3" download>MP3</a> · <a href="assets/music/KP-0002-Korpin-laulu.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">07</span><div><h3>Sauna keskiyöllä</h3><p>Sauna at Midnight</p></div>
+  <audio controls preload="none" aria-label="Sauna keskiyöllä"><source src="assets/music/KP-0007-Sauna-keskiyolla.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0007-Sauna-keskiyolla.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-07.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0007-Sauna-keskiyolla.mid" download>MIDI</a> · <a href="assets/music/KP-0007-Sauna-keskiyolla.mp3" download>MP3</a> · <a href="assets/music/KP-0007-Sauna-keskiyolla.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">08</span><div><h3>Kantelevälikohtaus</h3><p>The Kantele Incident</p></div>
+  <audio controls preload="none" aria-label="Kantelevälikohtaus"><source src="assets/music/KP-0003-Kantelevalikohtaus.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0003-Kantelevalikohtaus.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-08.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0003-Kantelevalikohtaus.mid" download>MIDI</a> · <a href="assets/music/KP-0003-Kantelevalikohtaus.mp3" download>MP3</a> · <a href="assets/music/KP-0003-Kantelevalikohtaus.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">09</span><div><h3>Poroni jätti minut ruotsalaisen takia</h3><p>My Reindeer Has Left Me for a Swede</p></div>
+  <audio controls preload="none" aria-label="Poroni jätti minut ruotsalaisen takia"><source src="assets/music/KP-0004-Poroni-jatti-minut.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0004-Poroni-jatti-minut.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-09.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0004-Poroni-jatti-minut.mid" download>MIDI</a> · <a href="assets/music/KP-0004-Poroni-jatti-minut.mp3" download>MP3</a> · <a href="assets/music/KP-0004-Poroni-jatti-minut.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">10</span><div><h3>Kaksi suksea, kolme käännöstä vasemmalle</h3><p>Two Skis, Three Left Turns</p></div>
+  <audio controls preload="none" aria-label="Kaksi suksea, kolme käännöstä vasemmalle"><source src="assets/music/KP-0010-Kaksi-suksea.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0010-Kaksi-suksea.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-10.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0010-Kaksi-suksea.mid" download>MIDI</a> · <a href="assets/music/KP-0010-Kaksi-suksea.mp3" download>MP3</a> · <a href="assets/music/KP-0010-Kaksi-suksea.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">11</span><div><h3>Hanuristin valitus suunnilleen d-mollissa</h3><p>The Accordionist&#x27;s Lament in Approximately D Minor</p></div>
+  <audio controls preload="none" aria-label="Hanuristin valitus suunnilleen d-mollissa"><source src="assets/music/KP-0011-Hanuristin-valitus.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0011-Hanuristin-valitus.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-11.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0011-Hanuristin-valitus.mid" download>MIDI</a> · <a href="assets/music/KP-0011-Hanuristin-valitus.mp3" download>MP3</a> · <a href="assets/music/KP-0011-Hanuristin-valitus.musicxml" download>MusicXML</a></div>
+</article>
+<article class="track">
+  <span class="track-no">12</span><div><h3>Ylimääräinen numero, jota kukaan ei pyytänyt</h3><p>An Encore Nobody Asked For</p></div>
+  <audio controls preload="none" aria-label="Ylimääräinen numero, jota kukaan ei pyytänyt"><source src="assets/music/KP-0012-Ylimaarainen-numero.mp3" type="audio/mpeg">Audio not supported.</audio>
+  <div class="track-links"><a href="assets/music/KP-0012-Ylimaarainen-numero.pdf">Score (PDF)</a> · <a class="lyrics-link" href="lyrics/track-12.html">Read lyrics · Finnish / English</a> · <a href="assets/music/KP-0012-Ylimaarainen-numero.mid" download>MIDI</a> · <a href="assets/music/KP-0012-Ylimaarainen-numero.mp3" download>MP3</a> · <a href="assets/music/KP-0012-Ylimaarainen-numero.musicxml" download>MusicXML</a></div>
+</article>
+</div>
+
+```

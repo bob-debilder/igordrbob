@@ -1,0 +1,20 @@
+---
+title: The Darker Side of Folk Music
+subtitle: Karhu & Perkele · Fictional newspaper review
+---
+
+[← Back to Karhu & Perkele](../karhu-perkele.html)
+
+The two preserved illustrations represent a fictional 1978 *Karjalainen* review, in Finnish and English. They are part of the band's invented history, not genuine newspaper archives.
+
+## Finnish original {#finnish}
+
+```{=html}
+<figure class="newspaper-scan"><a href="../assets/music/art/karhu/review-finnish.webp" target="_blank" rel="noopener"><img src="../assets/music/art/karhu/review-finnish.webp" alt="Fictional 1978 Karjalainen review: Kansanmusiikin synkempi puoli"></a></figure>
+```
+
+## English translation {#english}
+
+```{=html}
+<figure class="newspaper-scan"><a href="../assets/music/art/karhu/review-english.webp" target="_blank" rel="noopener"><img src="../assets/music/art/karhu/review-english.webp" alt="Fictional 1978 Karjalainen review: The Darker Side of Folk Music"></a></figure>
+```

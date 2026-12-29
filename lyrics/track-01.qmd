@@ -1,0 +1,47 @@
+---
+title: "Karhu, joka ei suostunut tanssimaan"
+subtitle: "The Bear Who Wouldn't Dance"
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../karhu-perkele.html#tracks">← Karhu &amp; Perkele track list</a><span>Track 01 · KP-LP-0001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Karhu, joka ei suostunut tanssimaan demo"><source src="../assets/music/KP-0009-Karhu-joka-ei-tanssinut.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/KP-0009-Karhu-joka-ei-tanssinut.pdf">Score (PDF)</a></div></div>
+<p class="lyric-note">Original working lyrics. The English text is a reference translation, not a singable adaptation. Finnish prosody awaits native-speaker review.</p>
+<div class="lyric-columns"><div lang="fi">Suomi / Finnish</div><div lang="en">English translation</div></div>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Karhu seisoi tanssilavan<br>
+laidalla kuin vanha kuusi.<br>
+Rouva pyysi häntä tangoon,<br>
+Karhu sanoi: en mä tanssi!</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Karhu stood at the edge of the dance floor,<br>
+Like an old spruce.<br>
+A lady asked him to tango,<br>
+Karhu said: I do not dance!</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Rouva tarjosi nyt kaljaa,<br>
+Karhu nousi tuolistansa.<br>
+Luultiin että tanssi alkaa,<br>
+Karhu haki tuolin toisen.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The lady offered him a beer,<br>
+Karhu rose from his chair.<br>
+We thought the dancing would begin,<br>
+Karhu fetched another chair.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Perkelekin suostui tanssiin,<br>
+Karhu katsoi tanssijoita.<br>
+Yksi kaatui, kaksi horjui,<br>
+Sanoi: juuri siksi istun.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>Even Perkele agreed to dance,<br>
+Karhu watched the dancers.<br>
+One fell down, two staggered,<br>
+He said: that is precisely why I sit.</p></div></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Tuomari nousi lopulta,<br>
+sanoi: voittaja on Karhu!<br>
+Muut on viety sairaalaan jo,<br>
+Karhu istui, joi vain kaljaa.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>The judge stood up at last,<br>
+Said: Karhu is the winner!<br>
+The others have been taken to hospital,<br>
+Karhu sat, drinking his beer.</p></div></div></section>
+<section class="lyric-stanza chorus"><h2>Chorus (after every verse)</h2><div class="lyric-pair"><div class="lyric-language" lang="fi"><span class="mobile-language">Suomi / Finnish</span><p>Ei, ei, Karhu, tanssi vähän!<br>
+Yksi askel, toinen askel!<br>
+Karhu vastas: älä viitsi.<br>
+Minä mieluummin vain istun.</p></div><div class="lyric-language" lang="en"><span class="mobile-language">English translation</span><p>No, no, Karhu, dance a little!<br>
+One step, another step!<br>
+Karhu answered: do not bother.<br>
+I would rather just sit.</p></div></div></section>
+<nav class="lyric-bottom"><span></span><a href="../karhu-perkele.html#tracks">All tracks</a><a href="track-02.html">Track 02 →</a></nav>
+```

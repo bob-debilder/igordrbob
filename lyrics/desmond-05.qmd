@@ -1,0 +1,32 @@
+---
+title: "Which Came First?"
+subtitle: Desmond and the Disappointments
+---
+
+```{=html}
+<nav class="lyric-top"><a href="../desmond-and-the-disappointments.html#tracks">← Desmond and the Disappointments</a><span>Track 05 · ELP-001</span></nav>
+<div class="lyric-player"><audio controls preload="none" aria-label="Which Came First? demo"><source src="../assets/music/desmond/ELP-05-which-came-first.mp3" type="audio/mpeg">Audio not supported.</audio><div><a href="../assets/music/desmond/ELP-05-which-came-first.pdf">Score (PDF)</a> · <a href="../assets/music/desmond/ELP-05-which-came-first.mid" download>MIDI</a> · <a href="../assets/music/desmond/ELP-05-which-came-first.mp3" download>MP3</a> · <a href="../assets/music/desmond/ELP-05-which-came-first.musicxml" download>MusicXML</a></div></div>
+<p class="lyric-note">Working English lyrics · four distinct verses and a recurring chorus. The MP3 is an instrumental guide; lyric underlay and final vocal performance remain to be reviewed.</p>
+<section class="lyric-stanza"><h2>Verse 1</h2><div class="lyric-language"><p>Gerald set out at half past eight<br>
+The egg was rolling down the gate<br>
+Each claimed the other lagged behind<br>
+And both demanded I be kind.</p></div></section>
+<section class="lyric-stanza"><h2>Chorus</h2><div class="lyric-language"><p>Which came first? Consult the clock<br>
+The egg was quick, the bird could talk<br>
+The timekeeper made a little joke<br>
+And found his stopwatch slightly broke.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 2</h2><div class="lyric-language"><p>The judge was asked to break the tie<br>
+He made a toast and raised it high<br>
+A single yolk was on his plate<br>
+The verdict came a fraction late.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 3</h2><div class="lyric-language"><p>The chicken trained for half a year<br>
+The egg displayed no trace of fear<br>
+It rolled downhill without a coach<br>
+An unorthodox race approach.</p></div></section>
+<section class="lyric-stanza"><h2>Verse 4</h2><div class="lyric-language"><p>We tried to hold a second heat<br>
+The egg refused to take its seat<br>
+Gerald said we&#x27;d never know<br>
+And ate the evidence quite slow.</p></div></section>
+<p class="lyric-note">Performance form: Verse 1 – Chorus – Verse 2 – Chorus – Verse 3 – Chorus – instrumental verse – Verse 4 – Chorus.</p>
+<div class="lyric-bottom"><a href="../desmond-and-the-disappointments.html#tracks">All tracks</a><a href="desmond-04.html">← Previous track</a> <a href="desmond-06.html">Next track →</a></div>
+```

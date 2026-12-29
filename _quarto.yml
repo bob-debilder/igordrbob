@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - cartoons.qmd
+    - music.qmd
+    - karhu-perkele.qmd
+    - desmond-and-the-disappointments.qmd
+    - "lyrics/*.qmd"
+    - "reviews/*.qmd"
+    - writing.qmd
+    - jokes.qmd
+    - about.qmd
+  resources:
+    - assets/**
+    - CNAME
+    - .nojekyll
+website:
+  title: "Igor & Dr Bob"
+  description: "A human, an AI, and the curious things they make together."
+  site-url: https://igordrbob.ca
+  search: true
+  navbar:
+    left:
+      - href: cartoons.qmd
+        text: Cartoons
+      - href: jokes.qmd
+        text: Jokes
+      - href: music.qmd
+        text: Music
+      - href: writing.qmd
+        text: Writing
+      - href: about.qmd
+        text: About
+    right:
+      - href: https://themenagerie.ca
+        text: The Menagerie
+  page-footer:
+    left: "Igor & Dr Bob · Peachland, British Columbia, Canada"
+    right: "Igor & Bob"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    lang: en-CA
+    toc: false
+    page-layout: full
+execute:
+  enabled: false
