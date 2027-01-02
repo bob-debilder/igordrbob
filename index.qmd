@@ -85,6 +85,11 @@ page-layout: full
         "file": "geralds-road-crossing-lesson.webp",
         "title": "Gerald’s Road-Crossing Lesson",
         "alt": "Gerald reads from How to Cross Roads (successfully)."
+    },
+    {
+        "file": "insufficient-sample-size.webp",
+        "title": "Insufficient Sample Size",
+        "alt": "Desmond, Gerald, and Ella discuss sample sizes at Bob’s Bar."
     }
 ];
 

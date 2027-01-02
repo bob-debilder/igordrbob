@@ -9,7 +9,7 @@ Desmond’s pessimism, Gerald’s curiosity, and the occasional intervention by 
 
 ## A Life of Desmond {#accepted}
 
-*A Study in Limited Expectations* — the expanded fourth edition includes all thirteen accepted cartoons, two accepted alternate versions, and the original album-art appendix.
+*A Study in Limited Expectations* — the expanded fourth edition includes thirteen accepted cartoons from that edition, two accepted alternate versions, and the original album-art appendix.
 
 
 ```{=html}
@@ -109,6 +109,7 @@ Select any cartoon to enlarge it.
 ```{=html}
 
 <div class="cartoon-grid">
+<figure class="cartoon-card accepted" id="insufficient-sample-size"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Insufficient Sample Size"><img src="assets/cartoons/insufficient-sample-size.webp" alt="Desmond calls 2027 a disappointment; Gerald objects to the sample size, and Ella objects to the size of the peanut bowl." loading="lazy" decoding="async"></button><figcaption><strong>Insufficient Sample Size</strong><span>2027-01-01 · Accepted</span></figcaption></figure>
 <figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Desmond at Occam Café"><img src="assets/cartoons/desmond-at-occam-cafe.png" alt="Desmond drinking coffee at Occam Café." loading="lazy" decoding="async"></button><figcaption><strong>Desmond at Occam Café</strong><span>28 December 2026 · Approved master</span></figcaption></figure>
 <figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge Comedi-ant"><img src="assets/cartoons/comedi-ant.png" alt="Gerald listens to an ant performing comedy while Desmond facehoofs." loading="lazy" decoding="async"></button><figcaption><strong>Comedi-ant</strong><span>28 December 2026 · Preferred facehoof version</span></figcaption></figure>
 <figure class="cartoon-card accepted"><button type="button" class="cartoon-open cartoon-frame" data-status="accepted" aria-label="Enlarge The Fortune Teller"><img src="assets/cartoons/fortune-teller.webp" alt="Desmond and fortune’s disappointment." loading="lazy" decoding="async"></button><figcaption><strong>The Fortune Teller</strong><span>17 December 2026 · Accepted</span></figcaption></figure>
